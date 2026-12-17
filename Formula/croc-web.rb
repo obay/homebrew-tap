@@ -21,7 +21,7 @@ class CrocWeb < Formula
     system "npm", "run", "embed", "--prefix", "web"
 
     ENV["CGO_ENABLED"] = "0"
-    system "go", "build", *std_go_args(ldflags: "-s -w"), "./cmd/croc-web"
+    system "go", "build", *std_go_args, "./cmd/croc-web"
   end
 
   service do
