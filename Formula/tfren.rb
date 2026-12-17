@@ -5,22 +5,22 @@
 class Tfren < Formula
   desc "Terraform file organizer - splits and renames files according to OTN naming convention."
   homepage "https://github.com/obay/tfren"
-  version "1.0.4"
+  version "1.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/obay/tfren/releases/download/v1.0.4/tfren_Darwin_x86_64.tar.gz"
-      sha256 "7e1b4ee765279ffab48ea2375825cbe9298cbc24e592c12f444209ea981a9d45"
+      url "https://github.com/obay/tfren/releases/download/v1.1.1/tfren_Darwin_x86_64.tar.gz"
+      sha256 "ae06973731b1961af04d4d602dfbd8210ebbcee2385bde5b9a6832fbb9a4b6fb"
 
-      def install
+      define_method(:install) do
         bin.install "tfren"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/obay/tfren/releases/download/v1.0.4/tfren_Darwin_arm64.tar.gz"
-      sha256 "e928427624aca8669135af8206dbdfaa7ae8ebebc8fbebfa228e2d5532330fae"
+      url "https://github.com/obay/tfren/releases/download/v1.1.1/tfren_Darwin_arm64.tar.gz"
+      sha256 "860d8be2c9a8de2ff56f10a153871000ee7b4372762c60f7c424303a9da21e47"
 
-      def install
+      define_method(:install) do
         bin.install "tfren"
       end
     end
@@ -28,16 +28,16 @@ class Tfren < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/obay/tfren/releases/download/v1.0.4/tfren_Linux_x86_64.tar.gz"
-      sha256 "7a234a026b5e5924088bafe275ecbc4b89137e6eb8f0196a86222c7b347602e2"
-      def install
+      url "https://github.com/obay/tfren/releases/download/v1.1.1/tfren_Linux_x86_64.tar.gz"
+      sha256 "57a5031698d3c3eefed9444daa88f6ca6f43d17bf8c9fb68b8e9d966c2d24f5a"
+      define_method(:install) do
         bin.install "tfren"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/obay/tfren/releases/download/v1.0.4/tfren_Linux_arm64.tar.gz"
-      sha256 "feba64250f1a11f1a82f313bb5ea342eddb814db6c67a0ec79fef28829c3c65c"
-      def install
+      url "https://github.com/obay/tfren/releases/download/v1.1.1/tfren_Linux_arm64.tar.gz"
+      sha256 "c7dcab392005b92161385bf719d121dee56dd96368e668368432fb94dfe60069"
+      define_method(:install) do
         bin.install "tfren"
       end
     end
