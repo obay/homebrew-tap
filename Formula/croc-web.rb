@@ -16,7 +16,8 @@ class CrocWeb < Formula
 
   def install
     # The web client is built with npm and embedded into the Go binary.
-    system "npm", "ci", "--prefix", "web", *std_npm_args(prefix: false)
+    # Install scripts stay on: the @schollz/pqpake git dependency builds itself in its prepare script.
+    system "npm", "ci", "--prefix", "web", *(std_npm_args(prefix: false) - ["--ignore-scripts"])
     system "npm", "run", "embed", "--prefix", "web"
 
     ENV["CGO_ENABLED"] = "0"
