@@ -5,21 +5,21 @@
 class Rcmd < Formula
   desc "Operator CLI for the rcmd remote-exec relay"
   homepage "https://github.com/obay/rcmd"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/obay/rcmd/releases/download/v0.3.1/rcmd_0.3.1_darwin_amd64.tar.gz"
-      sha256 "ed39bc9b4a6cf826c8d479cb404360baa7e9886feceb69555f12508ff9529dd3"
+      url "https://github.com/obay/rcmd/releases/download/v0.3.2/rcmd_0.3.2_darwin_amd64.tar.gz"
+      sha256 "046b053d3d1c406be192cd216574be2eef325926bfa9051d83e7d73dd5606168"
 
       define_method(:install) do
         bin.install "rcmd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/obay/rcmd/releases/download/v0.3.1/rcmd_0.3.1_darwin_arm64.tar.gz"
-      sha256 "329072c446f5351244dc95c80289548578a29da9676bd897483f9d1153e41198"
+      url "https://github.com/obay/rcmd/releases/download/v0.3.2/rcmd_0.3.2_darwin_arm64.tar.gz"
+      sha256 "ef5ade03bdc4ab337d0633e962afa828f41252788eaa271b063588fd355240f7"
 
       define_method(:install) do
         bin.install "rcmd"
@@ -29,15 +29,15 @@ class Rcmd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/obay/rcmd/releases/download/v0.3.1/rcmd_0.3.1_linux_amd64.tar.gz"
-      sha256 "c5e44947d9f7062b6facf6237553a57a64be2d956762be8646794f4426d11e01"
+      url "https://github.com/obay/rcmd/releases/download/v0.3.2/rcmd_0.3.2_linux_amd64.tar.gz"
+      sha256 "ad09ec6ab96528ee26f3416e17ad93e7ffcc5dd20d486a6452b9f68775f51048"
       define_method(:install) do
         bin.install "rcmd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/obay/rcmd/releases/download/v0.3.1/rcmd_0.3.1_linux_arm64.tar.gz"
-      sha256 "463b62e9a01ae3f29cf178171e01afae2682a5d5ee06af5553cf9beb2ded3160"
+      url "https://github.com/obay/rcmd/releases/download/v0.3.2/rcmd_0.3.2_linux_arm64.tar.gz"
+      sha256 "73cba45c1317e3c519722fdf56c9f0cac16f7fe3c7fe4b54e9994e55c41c8dde"
       define_method(:install) do
         bin.install "rcmd"
       end
