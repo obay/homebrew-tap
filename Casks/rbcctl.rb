@@ -6,25 +6,25 @@ cask "rbcctl" do
     end
   end
 
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     on_arm do
-      sha256 "6e117708365d9b6a527bb2493c33723b699a90a77233d48d981fc65a2ff29ae5"
+      sha256 "cda1a9de4bbf6c55877529a0aaff152e07af15660947e9977d05755ce663707b"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/rbcctl/v#{version}/rbcctl_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "31d7b6489d8889a3f345330dbc3daf5da5a43589ee4425a430a0ef90e14120b7"
+      sha256 "f708b6b50b5bbc5f1d9ca9170032bad4912a92818e289911aad081fe80c38a56"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/rbcctl/v#{version}/rbcctl_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d39886ad3023c907e4df6ecebcf6c30975a47ba1ce262d7ce4ecbce374c17b1c"
+      sha256 "e53ab6e48abae6bba3400265e9da7872c3b35759686ac1da88f6ec7d05f30ce9"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/rbcctl/v#{version}/rbcctl_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4cda56db82caf39b6406c4653ccf8576258fe6221f61100a9cc988d8043e841d"
+      sha256 "ca656f36f33d98de38af53000f440e6a325f8dcf96a9af8ab797b2c89832ca97"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/rbcctl/v#{version}/rbcctl_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,5 +39,5 @@ cask "rbcctl" do
 
   binary "rbcctl"
 
-  # No zap stanza required
+  zap :not_required
 end
